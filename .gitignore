@@ -1,0 +1,6 @@
+/.lake
+*.olean
+.DS_Store
+/scratch
+/logs
+*.ndjson
