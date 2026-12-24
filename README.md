@@ -13,9 +13,10 @@ Compact means that every open cover has a finite subcover.
 **Status.** The proofs were written by an AI system (Claude). Lean checks that they are correct; no human expert has
 refereed the work or confirmed that the formal statements express the theorem as intended.
 
-The equivalence of (2) and (3) is known: it is due to K. Keremedis and E. Tachtsis (2001) and is quoted as Theorem 2.3
-in [arXiv:2008.01233](https://arxiv.org/abs/2008.01233). We did not find the equivalence with (1) in a literature search
-made in December 2026, in which the full text of the 2001 paper was not available.
+The equivalence of (2) and (3) is known: it is Theorem 8 of K. Keremedis and E. Tachtsis, *Countable sums and products of
+metrizable spaces in ZF*, Math. Log. Q. 51 (2005), 95–103, as quoted in Theorem 2.3 of
+[arXiv:2008.01233](https://arxiv.org/abs/2008.01233). We did not find the equivalence with (1) in a literature search made
+in December 2026. Of the 2005 paper only the abstract and the zbMATH review were available to us, not the full text.
 
 ## The statement
 
